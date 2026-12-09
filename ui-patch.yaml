@@ -1,0 +1,11 @@
+spec:
+  template:
+    spec:
+      containers:
+        - name: weatherapp-ui
+          env:
+            - name: SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: mysql-secret
+                  key: secret-key
